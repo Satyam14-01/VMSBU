@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VMSBU</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="overlay">
+      <h1>VMSBU</h1>
+      <p>Veer Madho Singh Bhandari Technical University</p>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="form-container">
+      <h2>Application Form</h2>
+      <p class="form-subtitle">Secure Your Seat Today!</p>
+      <form>
+        <div class="form-group">
+          <input type="text" name="name" placeholder=" " id="name" required>
+          <label for="name">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder=" " required>
+          <label for="email">Email</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" name="tel" placeholder=" " required>
+          <label for="tel">Phone Number</label>
+        </div>
+        <div class="form-group">
+          <input type="text" name="State" placeholder=" " required>
+          <label for="State">State</label>
+        </div>
+        <div class="form-group">
+          <input type="text" name="course" id="course" placeholder=" " required>
+          <label for="course">Course Interested</label>
+        </div>
+        <div class="form-group">
+          <input type="text" name="year-intake" placeholder=" " required>
+          <label for="year-intake">Year of Intake</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" name="Consent" id="Consent" required>
+          <label for="Consent">I agree to be contacted by the college</label>
+        </div>
+        <button type="submit">SUBMIT</button>
+      </form>
+    </section>
+
+    <section class="details-container">
+      <div class="card">
+        <h3>Courses Offered</h3>
+        <ul class="list-dots">
+          <li><span class="icon">🎓</span> B.Tech – CSE, ECE, ME, Civil</li>
+          <li><span class="icon">🔬</span> B.Sc – Physics, Chemistry, Maths, CS</li>
+          <li><span class="icon">💼</span> BBA – Marketing, HR, Finance</li>
+          <li><span class="icon">📈</span> MBA – Finance, Marketing, Operations</li>
+          <li><span class="icon">💊</span> B.Pharma – Pharmacy program</li>
+        </ul>
+        <button id="checkFeesBtn" class="modal-btn">Check Course-wise Fees</button>
+      </div>
+
+      <div class="card">
+        <h3>Placements</h3>
+        <ul class="list-dots">
+          <li><span class="icon">💰</span> Average Package: ₹4 LPA</li>
+          <li><span class="icon">🏆</span> Highest Package: ₹6 LPA</li>
+          <li><span class="icon">🏢</span> Top Recruiters: TCS, Infosys, Wipro, HCL, IBM</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Facilities</h3>
+        <ul class="list-dots">
+          <li><span class="icon">🏠</span> Hostel – Modern amenities</li>
+          <li><span class="icon">🧪</span> Labs – Engineering, Science, Computing</li>
+          <li><span class="icon">📚</span> Library – Digital & physical</li>
+          <li><span class="icon">⚽</span> Sports Complex – Indoor & outdoor</li>
+          <li><span class="icon">🎯</span> Placement & Training Support</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <section class="overview-container">
+    <div class="card">
+      <h2>Overview</h2>
+      <p>VMSBU focuses on academic excellence, practical learning, and holistic student development. The university fosters innovation, research, and strong industry ties to ensure students are prepared for future challenges. Modern laboratories, experienced faculty, and a vibrant campus environment provide an ideal setting for learning and growth.</p>
+    </div>
+  </section>
+
+  <div id="feesModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Course-wise Fees</h2>
+      <div id="feesContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
